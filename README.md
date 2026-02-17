@@ -2,6 +2,8 @@
 
 A simple GUI tool that fixes OrcaSlicer user profiles that disappear after restart.
 
+Suitable for Machine, Process and Filament vanishing profiles
+
 
 ## The Problem
 
