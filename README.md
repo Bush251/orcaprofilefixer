@@ -2,7 +2,6 @@
 
 A simple GUI tool that fixes OrcaSlicer user profiles that disappear after restart.
 
-![Screenshot](screenshot.png)
 
 ## The Problem
 
